@@ -1,0 +1,18 @@
+/* Gruber Darker for Waybar, from the palette of blazkowolf/gruber-darker.nvim.
+ * Import it at the top of ~/.config/waybar/style.css:
+ *   @import "themes/gruber-darker.css";
+ * then use the colours by name, for example: color: @accent;
+ */
+
+@define-color bg #181818;
+@define-color bg-alt #282828;
+@define-color border #453d41;
+@define-color fg #e4e4e4;
+@define-color muted #565f73;
+@define-color accent #ffdd33;
+@define-color red #f43841;
+@define-color green #73d936;
+@define-color brown #cc8c3c;
+@define-color niagara #96a6c8;
+@define-color wisteria #9e95c7;
+@define-color quartz #95a99f;
