@@ -52,6 +52,9 @@ Named colours do not reach Pango markup in the module `format` strings. Write th
 - [gruber-darker-sway](https://github.com/jaborvs/gruber-darker-sway): window borders and the swaybar.
 - [gruber-darker-omp](https://github.com/jaborvs/gruber-darker-omp): the omp coding agent.
 - [gruber-minimal-obsidian](https://github.com/jaborvs/gruber-minimal-obsidian): a minimal Obsidian theme.
+- [gruber-darker-mako](https://github.com/jaborvs/gruber-darker-mako): the same palette for mako notifications.
+- [gruber-darker-rofi](https://github.com/jaborvs/gruber-darker-rofi): the same palette for the rofi launcher.
+- [gruber-darker-swaylock](https://github.com/jaborvs/gruber-darker-swaylock): the same palette for the swaylock-effects lock screen.
 
 ## Credits
 
